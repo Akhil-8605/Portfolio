@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://akhilesh-8605-portfolio.vercel.app/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/akhil8605unicore/Akhilesh.png</image:loc>
+      <image:title>Akhilesh Adam — Software Engineer &amp; Full-Stack Developer</image:title>
+      <image:caption>Official portrait of Akhilesh Adam (Akhil Adam), Full-Stack Web, Mobile, and AI Developer from Solapur, Maharashtra, India.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://akhilesh-8605-portfolio.vercel.app/assets/Akhilesh%20Profile%20PIC.jpg</image:loc>
+      <image:title>Akhilesh Adam Profile Photo</image:title>
+      <image:caption>Akhilesh Adam — Software Engineer, React, Next.js, Node.js, React Native &amp; AI Developer.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://akhilesh-8605-portfolio.vercel.app/assets/Akhilesh%20Profile%20PIC.jpg</image:loc>
+      <image:title>Akhil Adam — Creative Technologist</image:title>
+      <image:caption>Portrait of Akhil Adam (Akhilesh Adam), Full-Stack &amp; AI Solutions Developer.</image:caption>
+    </image:image>
+  </url>
+</urlset>

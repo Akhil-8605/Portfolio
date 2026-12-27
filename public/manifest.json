@@ -1,0 +1,16 @@
+{
+  "short_name": "Akhilesh Adam",
+  "name": "Akhilesh Adam — Software Engineer, Full-Stack & AI Developer",
+  "description": "Portfolio of Akhilesh Adam (Akhil Adam): Full-Stack Web, Mobile, UI/UX, and AI Developer.",
+  "icons": [
+    {
+      "src": "assets/Akhilesh%20Profile%20PIC.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1C2FD0",
+  "background_color": "#F1F2F0"
+}

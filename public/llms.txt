@@ -1,0 +1,47 @@
+# Akhilesh Adam (Akhil Adam) — Software Engineer, Full-Stack & AI Developer
+
+> Official portfolio of Akhilesh Adam, a Software Engineer, Full-Stack Web & Mobile Developer, UI/UX Designer, and AI Developer based in Solapur, Maharashtra, India.
+
+## About
+- **Full Name**: Akhilesh Adam (also known as Akhil Adam, Akhil)
+- **Role**: Software Engineer, Full-Stack Developer, Mobile App Developer, AI Solutions Developer, UI/UX Designer
+- **Location**: Solapur, Maharashtra, India
+- **Availability**: Open to freelance projects, full-stack web/app/AI builds, creative collaborations, and software engineering roles.
+
+## Contact & Profiles
+- **Portfolio**: https://akhilesh-8605-portfolio.vercel.app/
+- **Email**: mailto:akhileshadam186@gmail.com
+- **Phone / WhatsApp**: +91 8605050804 | https://wa.me/918605050804
+- **GitHub**: https://github.com/akhil8605
+- **LinkedIn**: https://www.linkedin.com/in/akhil-8605-adam/
+- **Freelancer**: https://www.freelancer.in/u/akhil8605
+- **Instagram**: https://www.instagram.com/itz__your__akil/
+- **Resume / CV**: https://akhilesh-8605-portfolio.vercel.app/assets/Akhil%20Adam%20Resume.pdf
+- **Profile Photo**: https://ik.imagekit.io/akhil8605unicore/Akhilesh.png
+
+## Core Services ("What I Do With Code")
+1. **Artificial Intelligence**: Machine Learning, Deep Learning, AI Video generation & pipelines, Natural Language Processing, AI Automation.
+2. **Web Development**: Responsive web apps with React, Next.js, Node.js, MongoDB, Firebase, REST APIs, and performance optimization.
+3. **Mobile Development**: Native Android apps (Java / Android Studio) and cross-platform apps (React Native / Expo).
+4. **UI/UX Design**: User research, wireframing, interactive prototyping, and design systems in Figma.
+
+## Technical Skills
+JavaScript (98%), React (95%), Firebase (95%), Figma (92%), Java (90%), Android Studio (88%), Python (86%), Next.js (85%), AI / ML (85%), C++ (85%), AI Video (80%), React Native (80%), Node.js (75%), GCP (75%), MongoDB (60%).
+
+## Education
+- **B.Tech in Computer Science & Engineering** (2025 – Present) — MAEER's MIT College of Railway Engineering and Research, Barshi
+- **Diploma in Computer Science & Engineering** (2022 – 2025) — SPM Polytechnic College, Kumthe, Solapur
+- **Secondary (X) SSC** — Shri Markandeya High School
+
+## Featured Projects
+- **Unicore** — University Management System (React, Node.js, Firebase, Firestore) — https://unicore-8605.vercel.app
+- **Kitees** — Electronics Kits & Components E-Commerce Platform (React, Node.js, Firebase, Framer Motion) — https://kitees.vercel.app
+- **ChargeBay** — EV Charging Corporate Website (React, GSAP, Framer Motion) — https://ChargeBay.app
+- **WaterManager** — Mobile App for Water Bottle Shop Operations & Billing (React Native, Expo, Firestore) — https://github.com/akhil8605/WaterManager
+- **Anmol Tours & Travels** — Car & Bus Rental Corporate Website (React, Framer Motion, WhatsApp) — https://anmoltravels.vercel.app
+- **FutureMinds** — Kids Summer Vacation Programs Website (React, GSAP, Framer Motion) — https://futureminds.fun
+- **Vishwalatarati** — Educational Institution Website (React, GSAP, Bootstrap) — https://vishwalatarati.vercel.app
+- **TextNTalk** — Multi-Language Android Translation App with ML Kit OCR & TTS (Android Studio, Java, ML Kit) — https://github.com/akhil8605
+- **Grocery** — Online Grocery Store with Google Sign-In & QR Payments — https://akhil-8605.github.io/grocery/
+- **Student Marks Management** — Academic Analytics & Report Export Dashboard — https://akhil-8605.github.io/student-marks/
+- **ProjectNest** — Student Project Marketplace & Collaboration Platform — https://projectnest-8605.vercel.app
