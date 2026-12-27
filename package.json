@@ -11,7 +11,8 @@
   },
   "scripts": {
     "prepare:pictures": "uv run --with pillow --with numpy --with opencv-python-headless tools/prepare_pictures.py",
-    "prestart": "node tools/run_prepare.js",
+    "prestart": "node tools/fix_webpack_warning.js && node tools/run_prepare.js",
+    "prebuild": "node tools/fix_webpack_warning.js",
     "start": "react-scripts start",
     "build": "react-scripts build"
   },
